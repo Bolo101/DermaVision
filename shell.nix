@@ -8,7 +8,7 @@ let
 in
 pkgs.mkShell {
   buildInputs = [
-    pkgs.jdk17
+    pkgs.jdk21
     androidSdk
     pkgs.glibc
     pkgs.patchelf
